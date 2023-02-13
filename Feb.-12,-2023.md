@@ -1,0 +1,3 @@
+## Chose a data set and started data analysis
+
+Today I chose a suitable data set using commands of GEOmetadb. The data is from Sep. 15, 2018, not too old, and is expression data of human bone-marrow mesenchymal stem cells treated with ApoA-I for different time-points during osteogenesis ([GSE73087](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73087)). I started doing data analysis of the expression data in R.
