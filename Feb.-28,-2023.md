@@ -1,6 +1,6 @@
 ## Journal entry homework assignment
 
-For this assignment the UCSC Genome Browser was chosen.
+For this assignment the [UCSC Genome Browser](https://genome.ucsc.edu/index.html) was chosen.
 
 ### What sort of data is it? What sort of information does it offer us?
 
@@ -21,4 +21,9 @@ The individual human genomes seem to be static sources that are only updated wit
 https://hgdownload.soe.ucsc.edu/downloads.html
 
 ### How is the data formatted and released? Does it exist in some sort of standard file format?
+
+Annotation files are available in the [bigBed](https://genome.ucsc.edu/goldenPath/help/bigBed.html) format defined by UCSC, and is advantageous because only the portions of the files that are needed to display a particular region are transferred to the Genome Browser server. The annotation files are also available in .maf (Multiple Alignment Format) and the standard file format .fa (FASTA).
+
 ### What identifiers are associated with these annotations?
+
+HGNC symbol and UniProt identifiers are amongst those associated with these annotations.
