@@ -26,4 +26,8 @@ Yes, we now have antigen processing and presentation (GO:BP), Immunoregulatory i
 
 ### Which of the 4 ovarian cancer expression subtypes do you think this list represents?
 
+Immunoreactive because the results are immunology-related.
+
 ### Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?
+
+No, it's found only in the GO biological process results and not the biological pathways. The associated terms are: response to stimulus, response to stress, cellular response to stimulus, and positive regulation of biological process.
