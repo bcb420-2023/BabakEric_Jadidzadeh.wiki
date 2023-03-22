@@ -10,7 +10,27 @@
 
 ### Answers
 
-1. **Mesenchymal**
+1. * mesenchymal vs immuno rank file
+
+     The ranked list of genes is inputted into GSEAPreranked for processing.
+
+   * genesets from the baderlab geneset collection
+
+     The gene sets identify genes using the same feature identifiers as those used in the ranked list.
+
+   * maximum geneset size of 200
+
+     
+
+   * minimum geneset size of 15
+
+     
+
+   * gene set permutation
+
+     
+
+2. **Mesenchymal**
 
    Top GeneSet: HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDBHALLMARK%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION
 
@@ -43,3 +63,7 @@
    Number of genes in its leading edge:
 
    Top gene associated with this geneset: PROCR
+
+### References
+
+Subramanian, A., Tamayo, P., Mootha, V. K., Mukherjee, S., Ebert, B. L., Gillette, M. A., Paulovich, A., Pomeroy, S. L., Golub, T. R., Lander, E. S., & Mesirov, J. P. (2005). Gene set enrichment analysis: a knowledge-based approach for interpreting genome-wide expression profiles. Proceedings of the National Academy of Sciences of the United States of America, 102(43), 15545–15550. [https://doi.org/10.1073/pnas.0506580102](https://doi.org/10.1073/pnas.0506580102)
