@@ -20,15 +20,15 @@
 
    * maximum geneset size of 200
 
-     
+     Limiting the size to 200 makes it so the results are filtered from too large of a geneset that would tax resources and make complicated data.
 
    * minimum geneset size of 15
 
-     
+     A minimum size so that there is enough data to use to return.
 
    * gene set permutation
 
-     
+     The number of times the data is "shuffled" and is for preranked gene lists.
 
 2. **Mesenchymal**
 
@@ -42,7 +42,7 @@
 
    FDR: 0.0
 
-   Number of genes in its leading edge:
+   Number of genes in its leading edge: about 85
 
    Top gene associated with this geneset: FBN1
 
@@ -60,7 +60,7 @@
 
    FDR: 0.0
 
-   Number of genes in its leading edge:
+   Number of genes in its leading edge: about 50
 
    Top gene associated with this geneset: PROCR
 
